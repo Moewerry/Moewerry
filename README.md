@@ -26,13 +26,3 @@
   <img src="https://img.shields.io/badge/Nginx-009639?style=flat&amp;logo=nginx&amp;logoColor=white" alt="Nginx">
 </p>
 
-## 最近的提交
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Moewerry/Moewerry/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Moewerry/Moewerry/output/github-contribution-grid-snake.svg">
-    <img alt="Moewerry 的贡献贪吃蛇动画" src="https://raw.githubusercontent.com/Moewerry/Moewerry/output/github-contribution-grid-snake.svg" width="100%">
-  </picture>
-</p>
-
