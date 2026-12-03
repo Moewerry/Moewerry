@@ -1,8 +1,6 @@
 <p>
-  <img src="./assets/profile-banner.png" width="100%" alt="Moewerry">
+  <img src="./assets/profile-banner-clean.png" width="100%" alt="Moewerry">
 </p>
-
-我主要写前端，也做一些后端和桌面工具。
 
 ## 最近做的东西
 
